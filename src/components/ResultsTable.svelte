@@ -173,7 +173,7 @@
         {#each columns as column (column.key)}
           <th
             scope="col"
-            class={column.key === 'symbol' ? 'l' : ''}
+            class={column.key === 'symbol' || column.key === 'expiry' ? 'l' : ''}
             data-key={column.key}
             aria-sort={ariaSort(column.key)}
           >
