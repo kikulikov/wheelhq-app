@@ -173,7 +173,7 @@
         {#each columns as column (column.key)}
           <th
             scope="col"
-            class={column.key === 'symbol' || column.key === 'expiry' ? 'l' : ''}
+            class={column.key === 'symbol' ? 'l' : ''}
             data-key={column.key}
             aria-sort={ariaSort(column.key)}
           >
@@ -244,7 +244,7 @@
                 </span>
               </div>
             </td>
-            <td class="l"
+            <td
               >{expiryText(row.expiry, today)}<span class="event-slot"
                 >{#if earning}<button
                     type="button"
