@@ -91,6 +91,14 @@ th.l button {
   @apply justify-start;
 }
 
+th.c button {
+  @apply justify-center;
+}
+
+th.c {
+  text-align: center;
+}
+
 th button:focus-visible {
   @apply rounded-sm outline-2 outline-offset-2 outline-primary;
 }
